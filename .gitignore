@@ -1,0 +1,19 @@
+# Archivos compilados y salidas de build
+*.class
+*.jar
+bin/
+out/
+target/
+build/
+
+# IDEs y editores
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
